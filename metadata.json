@@ -1,0 +1,5 @@
+{
+  "name": "IET ClubHouse",
+  "description": "A student portal for IET DAVV that showcases club activities and events. Students can browse clubs, view upcoming events, and RSVP with a single click.",
+  "requestFramePermissions": []
+}
